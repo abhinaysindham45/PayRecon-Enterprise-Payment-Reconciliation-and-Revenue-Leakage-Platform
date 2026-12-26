@@ -1,0 +1,109 @@
+{
+    "batch_id": "BATCH_20261224_154045",
+    "validation_timestamp": "2026-12-24T15:40:55.144131",
+    "batch_status": "SUCCESS",
+    "total_mandatory_files": 11,
+    "files_passed": 11,
+    "files_failed": 0,
+    "files": [
+        {
+            "file_name": "olist_orders_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 99441,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_order_payments_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 103886,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_order_items_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 112650,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_customers_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 99441,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_products_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 32951,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_sellers_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 3095,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_order_reviews_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 99224,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "olist_geolocation_dataset.csv",
+            "status": "SUCCESS",
+            "row_count": 1000163,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "product_category_name_translation.csv",
+            "status": "SUCCESS",
+            "row_count": 71,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "bank_settlements.csv",
+            "status": "SUCCESS",
+            "row_count": 95473,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file_name": "gateway_transactions.csv",
+            "status": "SUCCESS",
+            "row_count": 103886,
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "errors": [],
+            "warnings": []
+        }
+    ]
+}

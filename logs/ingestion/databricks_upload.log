@@ -1,0 +1,288 @@
+2026-12-24 16:25:12,418 | INFO | Starting Databricks upload.
+2026-12-24 16:25:12,419 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 16:25:12,448 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-24 16:25:12,448 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/
+2026-12-24 16:25:12,449 | INFO | Executing: databricks fs mkdir dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045 --profile PAYRECON
+2026-12-24 16:25:12,565 | ERROR | Unable to execute Databricks CLI: [WinError 2] The system cannot find the file specified
+2026-12-24 16:25:12,567 | ERROR | UPLOAD FAILED | Batch ID: BATCH_20261224_154045
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 75, in run_cli
+    result = subprocess.run(
+        full_command,
+    ...<3 lines>...
+        timeout=1800
+    )
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 246, in main
+    upload_batch(batch_id, source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 162, in upload_batch
+    run_cli([
+    ~~~~~~~^^
+        "databricks",
+        ^^^^^^^^^^^^^
+    ...<2 lines>...
+        f"{VOLUME_PATH}/{batch_id}"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 101, in run_cli
+    raise RuntimeError(
+        "Databricks CLI is unavailable."
+    ) from error
+RuntimeError: Databricks CLI is unavailable.
+2026-12-24 16:39:09,162 | INFO | Starting Databricks upload.
+2026-12-24 16:39:09,165 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 16:39:09,169 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-24 16:39:09,170 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045
+2026-12-24 16:39:09,170 | INFO | Executing: databricks fs mkdir dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system --profile PAYRECON
+2026-12-24 16:39:09,208 | ERROR | Unable to execute Databricks CLI: [WinError 2] The system cannot find the file specified
+2026-12-24 16:39:09,209 | ERROR | UPLOAD FAILED | Batch ID: BATCH_20261224_154045
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 75, in run_cli
+    result = subprocess.run(
+        full_command,
+    ...<3 lines>...
+        timeout=1800
+    )
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 246, in main
+    upload_batch(batch_id, source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 162, in upload_batch
+    run_cli([
+    ~~~~~~~^^
+        "databricks",
+        ^^^^^^^^^^^^^
+    ...<2 lines>...
+        f"{VOLUME_PATH}"
+        ^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 101, in run_cli
+    raise RuntimeError(
+        "Databricks CLI is unavailable."
+    ) from error
+RuntimeError: Databricks CLI is unavailable.
+2026-12-24 16:56:47,434 | INFO | Starting Databricks upload.
+2026-12-24 16:56:47,536 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 16:56:47,593 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-24 16:56:47,594 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045
+2026-12-24 16:56:47,686 | ERROR | UPLOAD FAILED | Batch ID: BATCH_20261224_154045
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 253, in main
+    upload_batch(batch_id, source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 169, in upload_batch
+    run_cli([
+    ~~~~~~~^^
+        "databricks",
+        ^^^^^^^^^^^^^
+    ...<2 lines>...
+        f"{VOLUME_PATH}"
+        ^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 70, in run_cli
+    raise RuntimeError(
+        "Databricks CLI not found in PATH. Restart your terminal."
+    )
+RuntimeError: Databricks CLI not found in PATH. Restart your terminal.
+2026-12-24 16:59:43,173 | INFO | Starting Databricks upload.
+2026-12-24 16:59:44,768 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 16:59:44,772 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-24 16:59:44,772 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045
+2026-12-24 16:59:44,825 | ERROR | UPLOAD FAILED | Batch ID: BATCH_20261224_154045
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 253, in main
+    upload_batch(batch_id, source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 169, in upload_batch
+    run_cli([
+    ~~~~~~~^^
+        "databricks",
+        ^^^^^^^^^^^^^
+    ...<2 lines>...
+        f"{VOLUME_PATH}"
+        ^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 70, in run_cli
+    raise RuntimeError(
+        "Databricks CLI not found in PATH. Restart your terminal."
+    )
+RuntimeError: Databricks CLI not found in PATH. Restart your terminal.
+2026-12-24 17:31:23,232 | INFO | Starting Databricks upload.
+2026-12-24 17:31:23,333 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 17:31:23,367 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-24 17:31:23,368 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045
+2026-12-24 17:31:23,368 | INFO | Executing: C:\Users\ABHINAY\AppData\Local\Microsoft\WinGet\Links\databricks.exe fs mkdir dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system --profile PAYRECON
+2026-12-24 17:37:43,989 | ERROR | Databricks CLI command failed.
+2026-12-24 17:37:45,600 | ERROR | Error: Warn: [hostmetadata] failed to fetch host metadata for https://dbc-412da7aa-4f1f.cloud.databricks.com, will skip for 1m0s
+Error: error getting token: context deadline exceeded
+
+2026-12-24 17:37:45,602 | ERROR | UPLOAD FAILED | Batch ID: BATCH_20261224_154045
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 82, in run_cli
+    result = subprocess.run(
+        full_command,
+    ...<3 lines>...
+        timeout=1800
+    )
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Users\\ABHINAY\\AppData\\Local\\Microsoft\\WinGet\\Links\\databricks.exe', 'fs', 'mkdir', 'dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system', '--profile', 'PAYRECON']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 253, in main
+    upload_batch(batch_id, source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 169, in upload_batch
+    run_cli([
+    ~~~~~~~^^
+        "databricks",
+        ^^^^^^^^^^^^^
+    ...<2 lines>...
+        f"{VOLUME_PATH}"
+        ^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 102, in run_cli
+    raise RuntimeError(
+        "Databricks operation failed."
+    ) from error
+RuntimeError: Databricks operation failed.
+2026-12-24 17:39:55,554 | INFO | Starting Databricks upload.
+2026-12-24 17:39:55,557 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 17:39:55,592 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-24 17:39:55,593 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045
+2026-12-24 17:39:55,604 | INFO | Executing: C:\Users\ABHINAY\AppData\Local\Microsoft\WinGet\Links\databricks.exe fs mkdir dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045 --profile PAYRECON
+2026-12-24 17:40:00,359 | INFO | Starting file upload.
+2026-12-24 17:40:00,359 | INFO | Executing: C:\Users\ABHINAY\AppData\Local\Microsoft\WinGet\Links\databricks.exe fs cp D:\PayRecon\data\validated\BATCH_20261224_154045 dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045 --recursive --overwrite --profile PAYRECON
+2026-12-24 17:41:50,669 | ERROR | Databricks CLI command failed.
+2026-12-24 17:41:50,765 | ERROR | Error: Error: Put "https://dbc-412da7aa-4f1f.cloud.databricks.com/api/2.0/fs/files/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_order_payments_dataset.csv?overwrite=true": write tcp 10.43.100.89:50381->3.128.237.222:443: wsasend: An existing connection was forcibly closed by the remote host.
+
+2026-12-24 17:41:50,767 | ERROR | UPLOAD FAILED | Batch ID: BATCH_20261224_154045
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 82, in run_cli
+    result = subprocess.run(
+        full_command,
+    ...<3 lines>...
+        timeout=1800
+    )
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Users\\ABHINAY\\AppData\\Local\\Microsoft\\WinGet\\Links\\databricks.exe', 'fs', 'cp', 'D:\\PayRecon\\data\\validated\\BATCH_20261224_154045', 'dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045', '--recursive', '--overwrite', '--profile', 'PAYRECON']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 253, in main
+    upload_batch(batch_id, source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 183, in upload_batch
+    run_cli([
+    ~~~~~~~^^
+        "databricks",
+        ^^^^^^^^^^^^^
+    ...<5 lines>...
+        "--overwrite"
+        ^^^^^^^^^^^^^
+    ])
+    ^^
+  File "D:\PayRecon\src\ingestion\upload_to_databricks.py", line 102, in run_cli
+    raise RuntimeError(
+        "Databricks operation failed."
+    ) from error
+RuntimeError: Databricks operation failed.
+2026-12-25 16:44:51,846 | INFO | Starting Databricks upload.
+2026-12-25 16:44:52,178 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-25 16:44:52,205 | INFO | Batch validation confirmed: BATCH_20261224_154045
+2026-12-25 16:44:52,233 | INFO | Creating destination: dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045
+2026-12-25 16:44:52,249 | INFO | Executing: C:\Users\ABHINAY\AppData\Local\Microsoft\WinGet\Links\databricks.exe fs mkdir dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045 --profile PAYRECON
+2026-12-25 16:44:56,299 | INFO | Starting file upload.
+2026-12-25 16:44:56,299 | INFO | Executing: C:\Users\ABHINAY\AppData\Local\Microsoft\WinGet\Links\databricks.exe fs cp D:\PayRecon\data\validated\BATCH_20261224_154045 dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045 --recursive --overwrite --profile PAYRECON
+2026-12-25 16:47:13,107 | INFO | D:\PayRecon\data\validated\BATCH_20261224_154045/olist_order_payments_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_order_payments_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_customers_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_customers_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_products_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_products_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_sellers_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_sellers_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/product_category_name_translation.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/product_category_name_translation.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/gateway_transactions.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/gateway_transactions.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_order_reviews_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_order_reviews_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_order_items_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_order_items_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_orders_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_orders_dataset.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/bank_settlements.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/bank_settlements.csv
+D:\PayRecon\data\validated\BATCH_20261224_154045/olist_geolocation_dataset.csv -> dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/olist_geolocation_dataset.csv
+2026-12-25 16:47:13,232 | INFO | Upload command completed.
+2026-12-25 16:47:13,232 | INFO | Executing: C:\Users\ABHINAY\AppData\Local\Microsoft\WinGet\Links\databricks.exe fs ls dbfs:/Volumes/payrecon_enterprise_payment_reconciliation_and_revenue_leakage_platform/payrecon_project/order_system/BATCH_20261224_154045/ --profile PAYRECON
+2026-12-25 16:47:15,164 | INFO | bank_settlements.csv
+gateway_transactions.csv
+olist_customers_dataset.csv
+olist_geolocation_dataset.csv
+olist_order_items_dataset.csv
+olist_order_payments_dataset.csv
+olist_order_reviews_dataset.csv
+olist_orders_dataset.csv
+olist_products_dataset.csv
+olist_sellers_dataset.csv
+product_category_name_translation.csv
+2026-12-25 16:47:15,164 | INFO | All 11 files verified in Databricks.
+2026-12-25 16:47:15,165 | INFO | UPLOAD SUCCESSFUL | Batch ID: BATCH_20261224_154045

@@ -1,0 +1,31 @@
+2026-12-24 15:40:45,324 | INFO | Starting PayRecon file validation.
+2026-12-24 15:40:45,324 | INFO | Batch ID: BATCH_20261224_154045
+2026-12-24 15:40:45,325 | INFO | Validating file: olist_orders_dataset.csv
+2026-12-24 15:40:46,462 | INFO | SUCCESS | olist_orders_dataset.csv | Rows: 99441
+2026-12-24 15:40:46,465 | INFO | Validating file: olist_order_payments_dataset.csv
+2026-12-24 15:40:47,063 | INFO | SUCCESS | olist_order_payments_dataset.csv | Rows: 103886
+2026-12-24 15:40:47,063 | INFO | Validating file: olist_order_items_dataset.csv
+2026-12-24 15:40:47,958 | INFO | SUCCESS | olist_order_items_dataset.csv | Rows: 112650
+2026-12-24 15:40:47,960 | INFO | Validating file: olist_customers_dataset.csv
+2026-12-24 15:40:48,488 | INFO | SUCCESS | olist_customers_dataset.csv | Rows: 99441
+2026-12-24 15:40:48,489 | INFO | Validating file: olist_products_dataset.csv
+2026-12-24 15:40:48,640 | INFO | SUCCESS | olist_products_dataset.csv | Rows: 32951
+2026-12-24 15:40:48,640 | INFO | Validating file: olist_sellers_dataset.csv
+2026-12-24 15:40:48,675 | INFO | SUCCESS | olist_sellers_dataset.csv | Rows: 3095
+2026-12-24 15:40:48,676 | INFO | Validating file: olist_order_reviews_dataset.csv
+2026-12-24 15:40:49,296 | INFO | SUCCESS | olist_order_reviews_dataset.csv | Rows: 99224
+2026-12-24 15:40:49,296 | INFO | Validating file: olist_geolocation_dataset.csv
+2026-12-24 15:40:53,166 | INFO | SUCCESS | olist_geolocation_dataset.csv | Rows: 1000163
+2026-12-24 15:40:53,167 | INFO | Validating file: product_category_name_translation.csv
+2026-12-24 15:40:53,186 | INFO | SUCCESS | product_category_name_translation.csv | Rows: 71
+2026-12-24 15:40:53,187 | INFO | Validating file: bank_settlements.csv
+2026-12-24 15:40:54,066 | INFO | SUCCESS | bank_settlements.csv | Rows: 95473
+2026-12-24 15:40:54,067 | INFO | Validating file: gateway_transactions.csv
+2026-12-24 15:40:54,502 | INFO | SUCCESS | gateway_transactions.csv | Rows: 103886
+2026-12-24 15:40:55,143 | INFO | All files passed validation. Batch copied to: D:\PayRecon\data\validated\BATCH_20261224_154045
+2026-12-24 15:40:55,149 | INFO | Validation report saved: D:\PayRecon\logs\ingestion\reports\BATCH_20261224_154045_report.json
+2026-12-24 15:40:55,150 | INFO | -----------------------------------
+2026-12-24 15:40:55,151 | INFO | BATCH STATUS: SUCCESS
+2026-12-24 15:40:55,152 | INFO | FILES PASSED: 11
+2026-12-24 15:40:55,153 | INFO | FILES FAILED: 0
+2026-12-24 15:40:55,154 | INFO | -----------------------------------
